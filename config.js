@@ -1,3 +1,3 @@
 // Адрес твоего основного VPS-бэкенда (или Cloudflare Worker прокси)
 // Можно также переопределить прямо в браузере через ?api=https://...
-window.C4EBU_API_BASE = 'https://film.komboko.fun';
+window.C4EBU_API_BASE = 'https://kino.c4ebuk.workers.dev/';
